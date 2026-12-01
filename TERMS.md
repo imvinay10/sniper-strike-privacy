@@ -11,7 +11,7 @@ These terms are an agreement between you and Vinay Mahajan ("we", "us"), the dev
 | Who can play | Anyone allowed to use Google Play where they live; under-18s with a parent's or guardian's permission |
 | Your licence | You may play the game for personal, non-commercial use |
 | Fair play | No cheating, hacking, harassment or offensive nicknames |
-| Purchases | Gun skins and "Remove ads" are a licence to use digital items in the game, bought through Google Play |
+| Purchases | Gun skins are a licence to use digital items in the game, bought through Google Play |
 | Refunds | Handled under Google Play's refund policies |
 | Online play | Servers may change or stop; matches can disconnect |
 | Privacy | See our [Privacy Policy](PRIVACY.md) |
@@ -47,7 +47,7 @@ Wi-Fi matches are hosted by a player's device, and online matches by game server
 
 ## 5. In-app purchases and virtual items
 
-The game offers optional one-time purchases: gun skins and "Remove ads". Some skins can also be earned by playing.
+The game offers optional one-time purchases of gun skins. Some skins can also be earned by playing.
 
 - Purchases are made through Google Play Billing and are subject to the [Google Play Terms of Service](https://play.google.com/about/play-terms/). Google processes all payments.
 - When you buy or earn an item, you receive a limited licence to use it in the game. Virtual items have no real-world money value, cannot be exchanged for cash, and cannot be transferred, sold or traded.
@@ -58,7 +58,7 @@ The game offers optional one-time purchases: gun skins and "Remove ads". Some sk
 
 ## 6. Advertising
 
-The game shows ads from Google AdMob in its menus and between matches. Ads come from third parties, and we are not responsible for the products or services they advertise. Buying "Remove ads" turns these ads off. How ads use data is explained in our [Privacy Policy](PRIVACY.md).
+The current version of the game shows no ads. If a future update adds ads, they will come from third parties, we will not be responsible for the products or services they advertise, and our [Privacy Policy](PRIVACY.md) will explain how ads use data before they appear.
 
 ## 7. Intellectual property
 
