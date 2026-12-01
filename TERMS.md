@@ -62,7 +62,7 @@ The current version of the game shows no ads. If a future update adds ads, they 
 
 ## 7. Intellectual property
 
-The game, including its code, artwork, characters, sounds, music, maps and name, belongs to Vinay Mahajan and is protected by copyright and other laws. These terms do not give you any ownership of the game or its content. Third-party services the game uses (such as Google Play and AdMob) are the property of their owners.
+The game, including its code, artwork, characters, sounds, music, maps and name, belongs to Vinay Mahajan and is protected by copyright and other laws. These terms do not give you any ownership of the game or its content. Third-party services the game uses (such as Google Play) are the property of their owners.
 
 ## 8. Updates and changes to the game
 
