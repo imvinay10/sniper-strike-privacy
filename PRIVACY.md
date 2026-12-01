@@ -21,7 +21,7 @@ You type a nickname to play. It is sent to the other players and the match host 
 
 ### Multiplayer connections
 
-To play over Wi-Fi or online, your device connects to the match host (another player’s phone on the same network) or to a game server. These see your device’s IP address and the gameplay data needed to run the match (position, aim, shots, score). Game servers keep this only while you are connected; a server may keep short operational logs (for example, that a nickname joined, and match results) to keep the service running.
+To play over Wi-Fi or online, your device connects to the match host (another player’s phone on the same network) or, where online play is offered, to a game server. These see your device’s IP address and the gameplay data needed to run the match (position, aim, shots, score). Game servers keep this only while you are connected; a server may keep short operational logs (for example, that a nickname joined, and match results) to keep the service running.
 
 ### Information stored on your device
 
