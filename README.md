@@ -1,3 +1,6 @@
 # Sniper Strike: Open Arena
 
-Privacy policy for the Android game Sniper Strike: Open Arena: [PRIVACY.md](PRIVACY.md)
+Policies for the Android game Sniper Strike: Open Arena:
+
+- [Privacy Policy](PRIVACY.md)
+- [Terms and Conditions](TERMS.md)

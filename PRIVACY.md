@@ -80,4 +80,4 @@ We may update this policy when the game changes. The new version will be posted 
 Email: mahajan.vinay10@gmail.com
 
 ---
-Sniper Strike: Open Arena · Privacy Policy · Effective 1 December 2026
+Sniper Strike: Open Arena · Privacy Policy · Effective 1 December 2026 · [Terms and Conditions](TERMS.md)
